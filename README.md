@@ -5,7 +5,7 @@
 </a>
 
 <a href="https://github.com/0402f">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=%E5%BE%80%E5%89%8D%E8%B5%B0%EF%BC%8C%E6%9C%9D%E7%9D%80%E5%85%89%20%E2%9C%A8%3BPytest%20%C2%B7%20Playwright%20%C2%B7%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%3B%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E4%BB%A3%E7%A0%81%20%E2%9A%A1%3B%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E5%A5%94%E8%B5%B4%E5%B1%B1%E6%B5%B7" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=680&lines=Keep%20walking%20toward%20the%20light%20%E2%9C%A8%3BPytest%20%C2%B7%20Playwright%20%C2%B7%20QA%20Automation%3BLet%20code%20do%20the%20repetitive%20work%20%E2%9A%A1%3BStay%20passionate%2C%20keep%20chasing%20the%20horizon" alt="typing" />
 </a>
 
 <br/>
@@ -21,27 +21,27 @@
 <br/><br/>
 
 <a href="https://github.com/0402f/Pytest-Playwright">
-  <img src="https://img.shields.io/badge/UI%20自动化-Pytest%20%2B%20Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+  <img src="https://img.shields.io/badge/UI%20Automation-Pytest%20%2B%20Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
 </a>
 <a href="https://github.com/0402f/Pytest-Apitest">
-  <img src="https://img.shields.io/badge/接口自动化-Pytest%20%2B%20Requests%20%2B%20Allure-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="API" />
+  <img src="https://img.shields.io/badge/API%20Automation-Pytest%20%2B%20Requests%20%2B%20Allure-0d1117?style=for-the-badge&logo=pytest&logoColor=0A9EDC" alt="API" />
 </a>
 
 </div>
 
 ---
 
-## 关于我
+## About Me
 
-- 🌱 目前专注于 **Python 自动化测试**：接口自动化 + UI 自动化
-- 🛠 常用技术栈：**Pytest · Playwright · Requests · Allure**
-- 🚀 热爱把重复劳动交给代码，追求稳定、清晰、可维护的测试框架
-- 📚 正在整理测试开发面试高频考点与实战笔记
-- 💬 座右铭：**往前走，朝着光** ✨
+- 🌱 Currently focused on **Python test automation**: API automation + UI automation
+- 🛠 Core stack: **Pytest · Playwright · Requests · Allure**
+- 🚀 Love handing repetitive work to code, building stable, clean and maintainable test frameworks
+- 📚 Organizing QA interview notes and hands-on practice
+- 💬 Motto: **Keep walking toward the light** ✨
 
 ---
 
-## 技术栈
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,java,vue,js,html,css,git,github,idea,vscode,postman,selenium,bash,linux,docker,mysql,redis,nginx&theme=dark&perline=9" alt="tech stack" />
@@ -69,13 +69,13 @@
 
 ---
 
-## 项目作品
+## Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🏯 Pytest-Playwright</h3>
-      <p>基于 <b>Playwright + Python + pytest</b> 的 UI 自动化测试框架，采用页面对象模型（POM），面向真实业务场景设计。</p>
+      <p>A UI automation framework built with <b>Playwright + Python + pytest</b>, following the Page Object Model (POM) and designed around real business scenarios.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
@@ -83,12 +83,12 @@
         <img src="https://img.shields.io/github/last-commit/0402f/Pytest-Playwright?style=flat-square&color=8b5cf6" alt="last commit" />
       </p>
       <p>
-        <a href="https://github.com/0402f/Pytest-Playwright"><b>🔗 查看仓库 →</b></a>
+        <a href="https://github.com/0402f/Pytest-Playwright"><b>🔗 View Repository →</b></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <h3>🚀 Pytest-Apitest</h3>
-      <p>基于 <b>Pytest + Requests + Allure</b> 的接口自动化测试框架：统一请求封装、多环境切换、HTML/Allure 报告、并发执行。</p>
+      <p>An API automation framework built with <b>Pytest + Requests + Allure</b>: unified request wrapper, multi-environment switching, HTML/Allure reports and parallel execution.</p>
       <p>
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
         <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="Pytest" />
@@ -96,7 +96,7 @@
         <img src="https://img.shields.io/github/last-commit/0402f/Pytest-Apitest?style=flat-square&color=8b5cf6" alt="last commit" />
       </p>
       <p>
-        <a href="https://github.com/0402f/Pytest-Apitest"><b>🔗 查看仓库 →</b></a>
+        <a href="https://github.com/0402f/Pytest-Apitest"><b>🔗 View Repository →</b></a>
       </p>
     </td>
   </tr>
@@ -104,7 +104,7 @@
 
 ---
 
-## 贡献统计
+## Contributions
 
 <p align="center">
   <picture>
@@ -118,7 +118,7 @@
 
 <div align="center">
 
-### ✨ 往前走，朝着光
+### ✨ Keep walking toward the light
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3500&pause=1000&color=8B5CF6&center=true&vCenter=true&width=520&lines=Thanks+for+visiting!+%F0%9F%8C%9F%3BKeep+calm+and+code+on+%F0%9F%9A%80" alt="typing footer" />
 
