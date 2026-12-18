@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/0402f">
-  <img src="assets/banner.svg?v=20261218b" alt="hello world banner" width="100%" />
+  <img src="assets/banner.svg?v=20261218c" alt="hello world banner" width="100%" />
 </a>
 
 <a href="https://github.com/0402f">
