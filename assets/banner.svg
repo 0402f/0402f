@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="0402f banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="0.55" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#1b0f33"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+    <style>
+      .fade { animation: fadeUp 1.6s ease-out both; }
+      .fade2 { animation: fadeUp 1.6s ease-out 0.35s both; }
+      .fade3 { animation: fadeUp 1.6s ease-out 0.7s both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(14px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .driftA { animation: driftA 9s ease-in-out infinite alternate; }
+      @keyframes driftA {
+        from { transform: translate(0px, 0px); }
+        to   { transform: translate(70px, -24px); }
+      }
+      .driftB { animation: driftB 11s ease-in-out infinite alternate; }
+      @keyframes driftB {
+        from { transform: translate(0px, 0px); }
+        to   { transform: translate(-60px, 18px); }
+      }
+      .waveA { animation: waveMove 14s linear infinite; }
+      .waveB { animation: waveMove 20s linear infinite reverse; }
+      @keyframes waveMove {
+        from { transform: translateX(0); }
+        to   { transform: translateX(-600px); }
+      }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+
+  <g class="driftA"><circle cx="180" cy="70" r="150" fill="url(#glowC)"/></g>
+  <g class="driftB"><circle cx="1020" cy="190" r="190" fill="url(#glowP)"/></g>
+
+  <g class="waveA" opacity="0.85">
+    <path d="M0 0 C 150 0 150 46 300 46 C 450 46 450 0 600 0 C 750 0 750 46 900 46 C 1050 46 1050 0 1200 0 C 1350 0 1350 46 1500 46 C 1650 46 1650 0 1800 0 L1800 260 L0 260 Z" fill="url(#waveA)" transform="translate(0,170)"/>
+  </g>
+  <g class="waveB" opacity="0.9">
+    <path d="M0 0 C 150 0 150 40 300 40 C 450 40 450 0 600 0 C 750 0 750 40 900 40 C 1050 40 1050 0 1200 0 C 1350 0 1350 40 1500 40 C 1650 40 1650 0 1800 0 L1800 260 L0 260 Z" fill="url(#waveB)" transform="translate(-300,205)"/>
+  </g>
+
+  <g class="fade">
+    <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#nameGrad)" filter="url(#soft)" opacity="0.55">0402f</text>
+    <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#nameGrad)">0402f</text>
+  </g>
+
+  <g class="fade2">
+    <text x="600" y="158" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="22" fill="#cbd5e1" letter-spacing="2">不懂 · 往前走，朝着光</text>
+  </g>
+
+  <g class="fade3" font-family="'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace">
+    <text x="600" y="200" text-anchor="middle" font-size="16" fill="#67e8f9">$ pytest -v  # 把重复的事交给代码</text>
+  </g>
+</svg>
