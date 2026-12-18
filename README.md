@@ -95,10 +95,6 @@
 ## 贡献统计
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=0402f&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=8b5cf6&currStreakLabel=22d3ee&sideLabels=8b5cf6" alt="streak stats" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0402f/0402f/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0402f/0402f/output/snake.svg" />
