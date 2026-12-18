@@ -1,86 +1,201 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="0402f banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="0402f banner">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1020"/>
-      <stop offset="0.55" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#1b0f33"/>
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.5" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#150c29"/>
     </linearGradient>
     <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#22d3ee"/>
-      <stop offset="0.55" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
       <stop offset="1" stop-color="#f472b6"/>
     </linearGradient>
-    <linearGradient id="waveA" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#8b5cf6" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0.5"/>
     </linearGradient>
-    <linearGradient id="waveB" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    <linearGradient id="winBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
     </linearGradient>
     <radialGradient id="glowC" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/>
       <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowP" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0.5"/>
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0.45"/>
       <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
     </radialGradient>
-    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="6"/>
+    <radialGradient id="glowPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#7dd3fc" stroke-opacity="0.055" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="0.75" stop-color="#ffffff" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#gridFade)"/>
+    </mask>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <filter id="cardShadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.45"/>
     </filter>
     <style>
-      .fade { animation: fadeUp 1.6s ease-out both; }
-      .fade2 { animation: fadeUp 1.6s ease-out 0.35s both; }
-      .fade3 { animation: fadeUp 1.6s ease-out 0.7s both; }
+      .fade1 { animation: fadeUp 1.2s ease-out 0.05s both; }
+      .fade2 { animation: fadeUp 1.2s ease-out 0.25s both; }
+      .fade3 { animation: fadeUp 1.2s ease-out 0.45s both; }
+      .fade4 { animation: fadeUp 1.2s ease-out 0.65s both; }
+      .fade5 { animation: fadeUp 1.2s ease-out 0.85s both; }
       @keyframes fadeUp {
-        from { opacity: 0; transform: translateY(14px); }
+        from { opacity: 0; transform: translateY(12px); }
         to   { opacity: 1; transform: translateY(0); }
       }
-      .driftA { animation: driftA 9s ease-in-out infinite alternate; }
+      .driftA { animation: driftA 10s ease-in-out infinite alternate; }
       @keyframes driftA {
         from { transform: translate(0px, 0px); }
-        to   { transform: translate(70px, -24px); }
+        to   { transform: translate(60px, -20px); }
       }
-      .driftB { animation: driftB 11s ease-in-out infinite alternate; }
+      .driftB { animation: driftB 12s ease-in-out infinite alternate; }
       @keyframes driftB {
         from { transform: translate(0px, 0px); }
-        to   { transform: translate(-60px, 18px); }
+        to   { transform: translate(-50px, 16px); }
       }
-      .waveA { animation: waveMove 14s linear infinite; }
-      .waveB { animation: waveMove 20s linear infinite reverse; }
-      @keyframes waveMove {
-        from { transform: translateX(0); }
-        to   { transform: translateX(-600px); }
+      .driftC { animation: driftC 14s ease-in-out infinite alternate; }
+      @keyframes driftC {
+        from { transform: translate(0px, 0px); }
+        to   { transform: translate(40px, 18px); }
+      }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
       }
       .cursor { animation: blink 1s steps(1) infinite; }
       @keyframes blink { 50% { opacity: 0; } }
+      .twinkle { animation: twinkle 3.2s ease-in-out infinite; }
+      .twinkle2 { animation: twinkle 4.1s ease-in-out infinite 0.8s; }
+      .twinkle3 { animation: twinkle 3.7s ease-in-out infinite 1.6s; }
+      @keyframes twinkle {
+        0%, 100% { opacity: 0.85; }
+        50% { opacity: 0.15; }
+      }
+      .mono { font-family: 'Fira Code', 'Cascadia Code', 'JetBrains Mono', Consolas, Menlo, monospace; }
     </style>
   </defs>
 
-  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
-  <rect x="0.5" y="0.5" width="1199" height="259" rx="14" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" mask="url(#gridMask)"/>
 
-  <g class="driftA"><circle cx="180" cy="70" r="150" fill="url(#glowC)"/></g>
-  <g class="driftB"><circle cx="1020" cy="190" r="190" fill="url(#glowP)"/></g>
+  <g class="driftA"><circle cx="150" cy="60" r="190" fill="url(#glowC)"/></g>
+  <g class="driftB"><circle cx="1060" cy="230" r="210" fill="url(#glowP)"/></g>
+  <g class="driftC"><circle cx="620" cy="300" r="140" fill="url(#glowPink)"/></g>
 
-  <g class="waveA" opacity="0.85">
-    <path d="M0 0 C 150 0 150 46 300 46 C 450 46 450 0 600 0 C 750 0 750 46 900 46 C 1050 46 1050 0 1200 0 C 1350 0 1350 46 1500 46 C 1650 46 1650 0 1800 0 L1800 260 L0 260 Z" fill="url(#waveA)" transform="translate(0,170)"/>
+  <g fill="#e0f2fe">
+    <circle class="twinkle" cx="90" cy="44" r="1.6"/>
+    <circle class="twinkle2" cx="330" cy="26" r="1.3"/>
+    <circle class="twinkle3" cx="588" cy="58" r="1.4"/>
+    <circle class="twinkle" cx="706" cy="30" r="1.2"/>
+    <circle class="twinkle2" cx="1136" cy="52" r="1.6"/>
+    <circle class="twinkle3" cx="1010" cy="290" r="1.3"/>
+    <circle class="twinkle2" cx="46" cy="288" r="1.2"/>
   </g>
-  <g class="waveB" opacity="0.9">
-    <path d="M0 0 C 150 0 150 40 300 40 C 450 40 450 0 600 0 C 750 0 750 40 900 40 C 1050 40 1050 0 1200 0 C 1350 0 1350 40 1500 40 C 1650 40 1650 0 1800 0 L1800 260 L0 260 Z" fill="url(#waveB)" transform="translate(-300,205)"/>
+
+  <rect x="0.75" y="0.75" width="1198.5" height="318.5" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+
+  <!-- Code window -->
+  <g class="fade1" filter="url(#cardShadow)">
+    <rect x="52" y="58" width="560" height="204" rx="14" fill="#0d1117" fill-opacity="0.82"/>
+    <path d="M52 72 a14 14 0 0 1 14 -14 h532 a14 14 0 0 1 14 14 v20 h-560 z" fill="url(#winBar)"/>
+    <rect x="52.5" y="58.5" width="559" height="203" rx="14" fill="none" stroke="#94a3b8" stroke-opacity="0.18"/>
+    <line x1="52" y1="92" x2="612" y2="92" stroke="#94a3b8" stroke-opacity="0.14"/>
+    <circle cx="76" cy="75" r="5" fill="#ff5f57"/>
+    <circle cx="96" cy="75" r="5" fill="#febc2e"/>
+    <circle cx="116" cy="75" r="5" fill="#28c840"/>
+    <text x="142" y="79.5" class="mono" font-size="12" fill="#7d8590">profile.py — 0402f</text>
+    <rect x="470" y="67" width="126" height="17" rx="8.5" fill="#22d3ee" fill-opacity="0.08" stroke="#22d3ee" stroke-opacity="0.3" stroke-width="0.8"/>
+    <circle cx="482" cy="75.5" r="3" fill="#34d399" class="pulse"/>
+    <text x="491" y="79" class="mono" font-size="9.5" fill="#67e8f9">QA · 测试开发</text>
+
+    <g class="mono" font-size="13.5">
+      <text x="72" y="122" fill="#4b5563">1</text>
+      <text x="96" y="122" fill="#7dd3fc">class</text>
+      <text x="140" y="122" fill="#f0abfc">QAEngineer</text>
+      <text x="224" y="122" fill="#cbd5e1">:</text>
+
+      <text x="72" y="146" fill="#4b5563">2</text>
+      <text x="96" y="146" fill="#cbd5e1">name</text>
+      <text x="131" y="146" fill="#94a3b8">=</text>
+      <text x="146" y="146" fill="#a5d6a7">"0402f"</text>
+      <text x="206" y="146" fill="#cbd5e1">/</text>
+      <text x="219" y="146" fill="#a5d6a7">"不懂"</text>
+
+      <text x="72" y="170" fill="#4b5563">3</text>
+      <text x="96" y="170" fill="#cbd5e1">motto</text>
+      <text x="138" y="170" fill="#94a3b8">=</text>
+      <text x="153" y="170" fill="#fbbf24">"往前走，朝着光"</text>
+
+      <text x="72" y="194" fill="#4b5563">4</text>
+      <text x="96" y="194" fill="#cbd5e1">stack</text>
+      <text x="138" y="194" fill="#94a3b8">=</text>
+      <text x="153" y="194" fill="#cbd5e1">[</text>
+      <text x="161" y="194" fill="#f0abfc">"Pytest"</text>
+      <text x="227" y="194" fill="#94a3b8">,</text>
+      <text x="237" y="194" fill="#f0abfc">"Playwright"</text>
+      <text x="334" y="194" fill="#94a3b8">,</text>
+      <text x="344" y="194" fill="#f0abfc">"Requests"</text>
+      <text x="425" y="194" fill="#94a3b8">,</text>
+      <text x="435" y="194" fill="#f0abfc">"Allure"</text>
+      <text x="501" y="194" fill="#cbd5e1">]</text>
+
+      <text x="72" y="218" fill="#4b5563">5</text>
+      <text x="96" y="218" fill="#7dd3fc">def</text>
+      <text x="123" y="218" fill="#fbbf24">ship</text>
+      <text x="158" y="218" fill="#cbd5e1">(self):</text>
+      <text x="222" y="218" fill="#6b7280"># 把重复的事交给代码</text>
+
+      <text x="72" y="242" fill="#4b5563">6</text>
+      <text x="96" y="242" fill="#7dd3fc">return</text>
+      <text x="148" y="242" fill="#fbbf24">"往前走，朝着光"</text>
+      <text x="265" y="242" fill="#67e8f9" class="cursor">▌</text>
+    </g>
   </g>
 
-  <g class="fade">
-    <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#nameGrad)" filter="url(#soft)" opacity="0.55">0402f</text>
-    <text x="600" y="112" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="76" font-weight="800" fill="url(#nameGrad)">0402f</text>
-  </g>
-
+  <!-- Right: identity -->
   <g class="fade2">
-    <text x="600" y="158" text-anchor="middle" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="22" fill="#cbd5e1" letter-spacing="2">不懂 · 往前走，朝着光</text>
+    <rect x="660" y="66" width="176" height="28" rx="14" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="678" cy="80" r="4" fill="#22d3ee" class="pulse"/>
+    <text x="690" y="84.5" font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5" fill="#a5f3fc" letter-spacing="1.2">QA AUTOMATION</text>
   </g>
 
-  <g class="fade3" font-family="'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace">
-    <text x="600" y="200" text-anchor="middle" font-size="16" fill="#67e8f9">$ pytest -v  # 把重复的事交给代码</text>
+  <g class="fade3">
+    <text x="656" y="172" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="88" font-weight="800" fill="url(#nameGrad)" filter="url(#soft)" opacity="0.55">0402f</text>
+    <text x="656" y="172" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="88" font-weight="800" fill="url(#nameGrad)">0402f</text>
+  </g>
+
+  <g class="fade3">
+    <text x="662" y="210" font-family="'Segoe UI', 'PingFang SC', 'Microsoft YaHei', Arial, sans-serif" font-size="21" fill="#cbd5e1" letter-spacing="2">不懂 · 往前走，朝着光</text>
+  </g>
+
+  <g class="fade4">
+    <rect x="660" y="230" width="74" height="26" rx="13" fill="#8b5cf6" fill-opacity="0.12" stroke="#8b5cf6" stroke-opacity="0.45"/>
+    <text x="697" y="247.5" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#c4b5fd">Pytest</text>
+    <rect x="742" y="230" width="106" height="26" rx="13" fill="#22d3ee" fill-opacity="0.1" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <text x="795" y="247.5" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#a5f3fc">Playwright</text>
+    <rect x="856" y="230" width="96" height="26" rx="13" fill="#34d399" fill-opacity="0.1" stroke="#34d399" stroke-opacity="0.45"/>
+    <text x="904" y="247.5" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#a7f3d0">Requests</text>
+    <rect x="960" y="230" width="76" height="26" rx="13" fill="#f472b6" fill-opacity="0.1" stroke="#f472b6" stroke-opacity="0.45"/>
+    <text x="998" y="247.5" text-anchor="middle" font-family="'Fira Code','Cascadia Code',Consolas,monospace" font-size="11.5" fill="#fbcfe8">Allure</text>
+  </g>
+
+  <g class="fade5" font-family="'Fira Code', 'Cascadia Code', Consolas, Menlo, monospace">
+    <text x="662" y="288" font-size="14" fill="#67e8f9">$ pytest -v  <tspan fill="#6b7280"># 把重复的事交给代码</tspan></text>
   </g>
 </svg>

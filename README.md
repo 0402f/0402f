@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="0402f banner" width="100%" />
+<a href="https://github.com/0402f">
+  <img src="assets/banner.svg" alt="0402f banner" width="100%" />
+</a>
 
 <a href="https://github.com/0402f">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=620&lines=%E5%BE%80%E5%89%8D%E8%B5%B0%EF%BC%8C%E6%9C%9D%E7%9D%80%E5%85%89%20%E2%9C%A8%3BPytest%20%C2%B7%20Playwright%20%C2%B7%20%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95%3B%E6%8A%8A%E9%87%8D%E5%A4%8D%E7%9A%84%E4%BA%8B%E4%BA%A4%E7%BB%99%E4%BB%A3%E7%A0%81%20%E2%9A%A1%3B%E4%BF%9D%E6%8C%81%E7%83%AD%E7%88%B1%EF%BC%8C%E5%A5%94%E8%B5%B4%E5%B1%B1%E6%B5%B7" alt="typing" />
@@ -42,17 +44,27 @@
 ## 技术栈
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,git,github,vscode,bash,selenium,postman,idea,mysql,redis,docker&theme=dark" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=py,java,vue,js,html,css,git,github,idea,vscode,postman,selenium,bash,linux,docker,mysql,redis,nginx&theme=dark&perline=9" alt="tech stack" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="Pytest" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" alt="Selenium" />
   <img src="https://img.shields.io/badge/Allure-FF6C37?style=for-the-badge&logo=qase&logoColor=white" alt="Allure" />
   <img src="https://img.shields.io/badge/Requests-009688?style=for-the-badge&logo=python&logoColor=white" alt="Requests" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
 </p>
 
 ---
