@@ -15,7 +15,7 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=0402f&style=for-the-badge&color=8b5cf6&labelColor=0d1117" alt="profile views" />
 <a href="https://github.com/0402f?tab=repositories">
-  <img src="https://img.shields.io/badge/Repositories-3-22d3ee?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="repositories" />
+  <img src="https://img.shields.io/badge/Repositories-4-22d3ee?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="repositories" />
 </a>
 
 <br/><br/>
@@ -28,6 +28,9 @@
 </a>
 <a href="https://github.com/0402f/Pytest-Playwright">
   <img src="https://img.shields.io/badge/UI%20Automation-Pytest%20%2B%20Playwright-0d1117?style=for-the-badge&logo=playwright&logoColor=2EAD33" alt="Playwright" />
+</a>
+<a href="https://github.com/0402f/xquant">
+  <img src="https://img.shields.io/badge/Knowledge%20Ridge-Vue%203%20%2B%20Spring%20Boot-0d1117?style=for-the-badge&logo=vuedotjs&logoColor=42b883" alt="XQuant" />
 </a>
 
 </div>
@@ -122,6 +125,31 @@
       <p>
         <a href="https://now.jiewei.cloud/"><b>🌐 Live Demo →</b></a> &nbsp;·&nbsp;
         <a href="https://github.com/0402f/moments"><b>🔗 Repository →</b></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <a href="https://ridge.jiewei.cloud/">
+        <img src="assets/projects/xquant-preview.webp" alt="XQuant preview" width="100%" />
+      </a>
+      <h3>🏔️ Ridge · 知识山脊（XQuant）</h3>
+      <p>A full-stack personal digital garden — blog with Vditor editor &amp; writing calendar, project archive, year-in-review photo gallery with Live Photos, NetEase-powered vinyl music room, moments, friend links, and a WebGL particle galaxy <b>NovaTrace</b>. Ships with a Vite 6 + Vue 3 frontend, Spring Boot 3 + MyBatis-Plus backend, versioned SQL migrations and a Jenkins release pipeline.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Vue%203-42b883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3" />
+        <img src="https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot 3" />
+        <img src="https://img.shields.io/badge/MySQL%208-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8" />
+        <img src="https://img.shields.io/badge/WebGL-2A8FD8?style=flat-square&logo=webgl&logoColor=white" alt="WebGL" />
+        <img src="https://img.shields.io/badge/Jenkins-D33833?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />
+        <img src="https://img.shields.io/github/stars/0402f/xquant?style=flat-square&color=22d3ee" alt="stars" />
+        <img src="https://img.shields.io/github/last-commit/0402f/xquant?style=flat-square&color=8b5cf6" alt="last commit" />
+      </p>
+      <p>
+        <a href="https://ridge.jiewei.cloud/"><b>🌐 Live Demo →</b></a> &nbsp;·&nbsp;
+        <a href="https://github.com/0402f/xquant"><b>🔗 Repository →</b></a>
       </p>
     </td>
   </tr>
